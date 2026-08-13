@@ -1,0 +1,44 @@
+name: Bug report
+description: Report something broken or confusing in Bhassa
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Fill in what you can — only the first field is required.
+
+  - type: textarea
+    id: issue
+    attributes:
+      label: Issue
+      description: What happened? What did you expect instead? Include steps to reproduce if you can.
+      placeholder: |
+        e.g. "Signed in, switched the language to Hindi, clicked Start Learning — it asked me to sign in again even though I was already signed in."
+    validations:
+      required: true
+
+  - type: textarea
+    id: suggested-fix
+    attributes:
+      label: Suggested fix
+      description: Optional — if you have a guess at the cause or a fix in mind, note it here.
+      placeholder: Leave blank if you're not sure.
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Optional — drag and drop an image here, or paste one directly into this box.
+    validations:
+      required: false
+
+  - type: input
+    id: where
+    attributes:
+      label: Where did this happen?
+      description: Page/URL, browser, and device if relevant (e.g. "app.html, Safari on iPhone").
+    validations:
+      required: false
